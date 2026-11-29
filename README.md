@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“I don’t hate it. I just don’t like it at all and it’s terrible.” — Michael Scott*
+*“And I knew exactly what to do. But in a much more real sense, I had no idea what to do.” — Michael Scott*
 <!-- QUOTE:END -->
