@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“And I knew exactly what to do. But in a much more real sense, I had no idea what to do.” — Michael Scott*
+*“I just want to lie on the beach and eat hot dogs. That’s all I’ve ever wanted.” — Kevin Malone*
 <!-- QUOTE:END -->
