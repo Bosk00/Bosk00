@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“There are always a million reasons not to do something.” — Jan Levinson*
+*“I guess I’ve been working so hard, I forgot what it’s like to be hardly working.” — Michael Scott*
 <!-- QUOTE:END -->
