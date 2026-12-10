@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“I guess I’ve been working so hard, I forgot what it’s like to be hardly working.” — Michael Scott*
+*“I miss the days when there was only one party I didn’t want to go to.” — Ryan Howard*
 <!-- QUOTE:END -->
