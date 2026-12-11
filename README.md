@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“I miss the days when there was only one party I didn’t want to go to.” — Ryan Howard*
+*“I say dance, they say, ‘How high?'” — Michael Scott*
 <!-- QUOTE:END -->
