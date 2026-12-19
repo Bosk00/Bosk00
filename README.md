@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“Oh, you’re paying way too much for worms. Who’s your worm guy?” — Creed Bratton*
+*“News flash: You are not special.” — Stanley Hudson*
 <!-- QUOTE:END -->
