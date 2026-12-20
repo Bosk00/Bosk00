@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“News flash: You are not special.” — Stanley Hudson*
+*“I wanted to eat a pig in a blanket, in a blanket.” — Kevin Malone*
 <!-- QUOTE:END -->
