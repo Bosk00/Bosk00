@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“The only problem is whenever I try to make a taco, I get too excited and crush it.” — Kevin Malon*
+*“It’s a real shame because studies have shown that more information gets passed through water cooler gossip than through official memos. Which puts me at a disadvantage because I bring my own water to work.” — Dwight Schrute*
 <!-- QUOTE:END -->
