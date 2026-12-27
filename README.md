@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“I just want to lie on the beach and eat hot dogs. That’s all I’ve ever wanted.” — Kevin Malone*
+*“When Pam gets Michael’s old chair, I get Pam’s old chair. Then I’ll have two chairs. Only one to go.” — Creed Bratton*
 <!-- QUOTE:END -->
