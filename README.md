@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“When Pam gets Michael’s old chair, I get Pam’s old chair. Then I’ll have two chairs. Only one to go.” — Creed Bratton*
+*“It’s a real shame because studies have shown that more information gets passed through water cooler gossip than through official memos. Which puts me at a disadvantage because I bring my own water to work.” — Dwight Schrute*
 <!-- QUOTE:END -->
