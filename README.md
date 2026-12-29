@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“It’s a real shame because studies have shown that more information gets passed through water cooler gossip than through official memos. Which puts me at a disadvantage because I bring my own water to work.” — Dwight Schrute*
+*“I am a black belt in gift wrapping.” — Jim Halpert*
 <!-- QUOTE:END -->
