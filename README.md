@@ -31,5 +31,5 @@ My to-build list is longer than my free time, but a few things have made it out 
 ---
 
 <!-- QUOTE:START -->
-*“I’m always thinking one step ahead, like a carpenter that makes stairs.” — Andy Bernard*
+*“Who is Justice Beaver?” — Dwight Schrute*
 <!-- QUOTE:END -->
